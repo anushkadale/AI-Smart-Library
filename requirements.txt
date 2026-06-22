@@ -1,0 +1,11 @@
+flask
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+qrcode
+pillow
+joblib
+sqlite3
